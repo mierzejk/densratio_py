@@ -77,6 +77,9 @@ def alpha_normalize(values: array, alpha: float) -> array:
 
         outcome[i] = inserted
 
+    if inserted < alpha:
+        warn(f'Normalized vector contains at least one value [min={inserted}] less than alpha [{alpha}].',
+             RuntimeWarning)
     if not outcome.all():
         warn('Normalized vector contains some zero values.', RuntimeWarning)
 
