@@ -41,7 +41,7 @@ def to_numpy_matrix(x):
         return to_numpy_matrix(array(x))
 
 
-def alpha_normalize(values: array, alpha: float) -> array:
+def alpha_normalize(values: ndarray, alpha: float) -> ndarray:
     """
     Normalizes values less than 1 so the minimum value to replace 0 is symmetrical to alpha^-1
     with respect to the natural logarithm.
