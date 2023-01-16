@@ -65,7 +65,7 @@ def RuLSIF(x, y, alpha, sigma_range, lambda_range, kernel_num=100, verbose=True)
         lambda_ = opt_params["lambda"]
 
         if verbose:
-            print("Found optimal sigma = {:.3f}, lambda = {:.3f}.".format(sigma, lambda_))
+            print("Found optimal sigma = {:.7f}, lambda = {:.7f}.".format(sigma, lambda_))
 
     if verbose:
         print("Optimizing theta...")
@@ -189,7 +189,7 @@ def search_sigma_and_lambda(x, y, alpha, centers, sigma_range, lambda_range, ver
             score = (r_y.T.dot(r_y).A1 / 2 - r_x.sum(axis=0)) / n_min
 
             if verbose:
-                print("sigma = %.5f, lambda = %.5f, score = %.5f" % (sigma, lambda_, score))
+                print("sigma = %.7f, lambda = %.7f, score = %.5f" % (sigma, lambda_, score))
 
             if score < score_new:
                 score_new = score
